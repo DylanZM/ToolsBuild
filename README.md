@@ -6,7 +6,7 @@ tools builds is a compilation of websites focused on technology and aimed at dev
 
 1. Clone the source code to your device
 ```sh
-git clone https://github.com/DylanZM/ToolsBuild.git
+git clone https://github.com/DylanZM/portfolio-demo.git
 ```
 
 2. Install the project's dependencies
