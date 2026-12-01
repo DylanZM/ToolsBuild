@@ -25,4 +25,4 @@ npm run build
 ```
 
 ## AI DISCLOSURE
-AI was used to create the portfolio design in Figma—specifically the styles, color variables, and so on.
+AI was used to create the web design in Figma—specifically, the styles, color variables, and so on.
