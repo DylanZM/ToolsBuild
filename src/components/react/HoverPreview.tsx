@@ -60,6 +60,11 @@ const HoverPreview: React.FC = () => {
 
     const clear = () => window.clearTimeout(timer.current);
 
+    const isControl = (el: EventTarget | null) =>
+      !!(el as HTMLElement | null)?.closest?.(
+        "[data-favorite-toggle], [data-preview-ignore]",
+      );
+
     const hide = () => {
       clear();
       target.current = null;
@@ -80,6 +85,10 @@ const HoverPreview: React.FC = () => {
     };
 
     const onOver = (e: PointerEvent) => {
+      if (isControl(e.target)) {
+        hide();
+        return;
+      }
       const el = (e.target as HTMLElement)?.closest?.(
         "[data-preview-url]",
       ) as HTMLElement | null;
@@ -108,7 +117,12 @@ const HoverPreview: React.FC = () => {
 
     const onMove = (e: PointerEvent) => {
       pt.current = { x: e.clientX, y: e.clientY };
-      if (shown.current) place();
+      if (!shown.current) return;
+      if (isControl(e.target)) {
+        hide();
+        return;
+      }
+      place();
     };
 
     const onHide = () => hide();
