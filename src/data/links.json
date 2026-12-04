@@ -8311,5 +8311,44 @@
       "en": "Eleven animated controls with a cartoon rubber-hose look: each is a single dependency-free file and respects prefers-reduced-motion."
     },
     "addedAt": "2026-11-21"
+  },
+  {
+    "id": "ui-sdk",
+    "url": "https://ui-sdk.dev/",
+    "name": "UI SDK",
+    "category": "components",
+    "tags": [
+      "behaviors",
+      "headless",
+      "agents",
+      "accessibility",
+      "react",
+      "multi-framework",
+      "vercel"
+    ],
+    "desc": {
+      "es": "Más de 50 comportamientos de UI (popups, selección, focus, drag, virtualización) con los que un agente arma componentes en React, Vue, Svelte, Solid, Angular o web components, más una skill para enseñarle a usarlos.",
+      "en": "50+ UI behaviors (popups, selection, focus, drag, virtualization) that an agent composes into components for React, Vue, Svelte, Solid, Angular or web components, plus a skill that teaches it how to use them."
+    },
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "button-sounds",
+    "url": "https://buttons.joshwcomeau.com/",
+    "name": "Button Sounds",
+    "category": "motion",
+    "tags": [
+      "sounds",
+      "sfx",
+      "audio",
+      "buttons",
+      "npm",
+      "react"
+    ],
+    "desc": {
+      "es": "Colección gratuita de más de 50 clics y toggles multipista grabados para dar sonido táctil a la UI; pesa ~3 kB, se instala por npm y funciona con React o vanilla JS.",
+      "en": "Free collection of 50+ professionally recorded multi-sampled clicks and toggles for tactile UI sound; ~3 kB, installs from npm and works with React or vanilla JS."
+    },
+    "addedAt": "2026-12-04"
   }
 ]
