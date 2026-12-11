@@ -2,7 +2,14 @@
 
 ## Description
 
-tools builds is a compilation of websites focused on technology and aimed at developers.
+**Toolsbuild** is a curated, completely free collection of popular and emerging technology-focused websites built for developers.
+
+## Features
+
+- **Instant Search:** Quickly find relevant tools and websites using a real-time search bar.
+- **One-Click Bookmarks:** Save and organize your favorite resources by clicking the star icon.
+- **Live Hover Previews:** Preview any website on the spot simply by hovering your cursor over its card.
+- **AI Assistant Bot:** Ask the built-in AI avatar for tailored recommendations (e.g., *"Show me UI component libraries"* or *"Best tools for web design"*).
 
 1. Clone the source code to your device
 ```sh
