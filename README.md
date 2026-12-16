@@ -6,10 +6,10 @@
 
 ## Features
 
-- **Instant Search:** Quickly find relevant tools and websites using a real-time search bar.
-- **One-Click Bookmarks:** Save and organize your favorite resources by clicking the star icon.
-- **Live Hover Previews:** Preview any website on the spot simply by hovering your cursor over its card.
-- **AI Assistant Bot:** Ask the built-in AI avatar for tailored recommendations (e.g., *"Show me UI component libraries"* or *"Best tools for web design"*).
+- Instant Search: Quickly find relevant tools and websites using a real-time search bar.
+- One-Click Bookmarks: Save and organize your favorite resources by clicking the star icon.
+- Live Hover Previews: Preview any website on the spot simply by hovering your cursor over its card.
+- AI Assistant Bot: Ask the built-in AI avatar for tailored recommendations.
 
 1. Clone the source code to your device
 ```sh
