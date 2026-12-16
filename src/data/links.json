@@ -8367,5 +8367,23 @@
       "en": "Plays keyboard sounds as you type in Windows apps. Includes 14 sound packs and a three-day trial from first launch, then requires a one-time purchase."
     },
     "addedAt": "2026-12-16"
+  },
+  {
+    "id": "health-vietnam",
+    "url": "https://github.com/healthvietnam/healthvietnam.com",
+    "name": "Health Vietnam",
+    "category": "MCPs",
+    "tags": [
+      "MCP",
+      "skills",
+      "health",
+      "calculators",
+      "free"
+    ],
+    "desc": {
+      "es": "Directorio médico en 15 idiomas (CC BY 4.0), 5 Agent Skills (SKILL.md), 16 calculadoras clínicas gratuitas en el navegador y servidor MCP remoto sin autenticación.",
+      "en": "15-language health directory (CC BY 4.0), 5 SKILL.md agent skills, 16 free browser-private clinical calculators, and a zero-auth Streamable HTTP Remote MCP server."
+    },
+    "addedAt": "2026-12-17"
   }
 ]
