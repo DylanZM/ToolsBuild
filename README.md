@@ -9,7 +9,7 @@
 - Instant Search: Quickly find relevant tools and websites using a real-time search bar.
 - One-Click Bookmarks: Save and organize your favorite resources by clicking the star icon.
 - Live Hover Previews: Preview any website on the spot simply by hovering your cursor over its card.
-- AI Assistant Bot: Ask the built-in AI avatar for tailored recommendations.
+- AI Assistant Bot: You ask him about websites for specific types of work, and he provides recommendations.
 
 1. Clone the source code to your device
 ```sh
