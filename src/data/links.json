@@ -8350,5 +8350,22 @@
       "en": "Free collection of 50+ professionally recorded multi-sampled clicks and toggles for tactile UI sound; ~3 kB, installs from npm and works with React or vanilla JS."
     },
     "addedAt": "2026-12-04"
+  },
+  {
+    "id": "klakk",
+    "url": "https://tryklakk.com/en/windows/",
+    "name": "Klakk",
+    "category": "utilities",
+    "tags": [
+      "windows",
+      "keyboard",
+      "audio",
+      "typing"
+    ],
+    "desc": {
+      "es": "Reproduce sonidos de teclado al escribir en Windows. Incluye 14 paquetes de sonidos y una prueba de tres días desde el primer inicio. Después requiere una compra única.",
+      "en": "Plays keyboard sounds as you type in Windows apps. Includes 14 sound packs and a three-day trial from first launch, then requires a one-time purchase."
+    },
+    "addedAt": "2026-12-16"
   }
 ]
