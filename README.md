@@ -2,7 +2,7 @@
 
 ## Description
 
-**Toolsbuild** is a curated, completely free collection of popular and emerging technology-focused websites built for developers.
+**Toolsbuild** is a curated, completely free collection of popular and emerging technology focused websites built for developers.
 
 ## Features
 
@@ -32,4 +32,4 @@ npm run build
 ```
 
 ## AI DISCLOSURE
-AI was used to create the web design in Figma—specifically, the styles, color variables, and so on.
+AI was used to create the web design in Figma specifically, the styles, color variables, and so on.
