@@ -8352,6 +8352,23 @@
     "addedAt": "2026-12-04"
   },
   {
+    "id": "klakk",
+    "url": "https://tryklakk.com/en/windows/",
+    "name": "Klakk",
+    "category": "utilities",
+    "tags": [
+      "windows",
+      "keyboard",
+      "audio",
+      "typing"
+    ],
+    "desc": {
+      "es": "Reproduce sonidos de teclado al escribir en Windows. Incluye 14 paquetes de sonidos y una prueba de tres días desde el primer inicio. Después requiere una compra única.",
+      "en": "Plays keyboard sounds as you type in Windows apps. Includes 14 sound packs and a three-day trial from first launch, then requires a one-time purchase."
+    },
+    "addedAt": "2026-12-16"
+  },
+  {
     "id": "health-vietnam",
     "url": "https://github.com/healthvietnam/healthvietnam.com",
     "name": "Health Vietnam",
