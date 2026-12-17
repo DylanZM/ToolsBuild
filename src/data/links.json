@@ -8385,5 +8385,22 @@
       "en": "15-language health directory (CC BY 4.0), 5 SKILL.md agent skills, 16 free browser-private clinical calculators, and a zero-auth Streamable HTTP Remote MCP server."
     },
     "addedAt": "2026-12-17"
+  },
+  {
+    "id": "bestjson",
+    "url": "https://bestjson.com/",
+    "name": "BestJSON",
+    "category": "build",
+    "tags": [
+      "json",
+      "formatter",
+      "validator",
+      "free"
+    ],
+    "desc": {
+      "es": "Herramientas JSON gratuitas en el navegador para formatear, validar y previsualizar reparaciones de sintaxis sin subir los datos. No requiere cuenta.",
+      "en": "Free browser-local JSON formatting, validation and syntax-repair previews without uploading input. No account required."
+    },
+    "addedAt": "2026-12-18"
   }
 ]
