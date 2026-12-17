@@ -1597,6 +1597,23 @@
     }
   },
   {
+    "id": "spokesx",
+    "url": "https://www.spokesx.com",
+    "name": "SpokesX",
+    "category": "ai",
+    "tags": [
+      "video",
+      "avatars",
+      "marketing",
+      "workspace"
+    ],
+    "desc": {
+      "es": "Workspace de creación de videos cortos con portavoces IA reutilizables, cotización exacta de créditos, revisión previa y 6 calculadoras web gratuitas sin registro.",
+      "en": "AI spokesperson and prompt video marketing workspace with reusable AIGC actors, exact pre-generation credit quotes, human review, MP4 export, and 6 free no-signup tools."
+    },
+    "addedAt": "2026-12-17"
+  },
+  {
     "id": "free-for-dev",
     "url": "https://free-for.dev",
     "name": "Free for Dev",
