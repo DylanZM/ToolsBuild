@@ -8419,5 +8419,23 @@
       "en": "Free browser-local JSON formatting, validation and syntax-repair previews without uploading input. No account required."
     },
     "addedAt": "2026-12-18"
+  },
+  {
+    "id": "seedtopic-mcp",
+    "url": "https://seedtopic.com/api-docs?lang=en#mcp",
+    "name": "SeedTopic MCP",
+    "category": "MCPs",
+    "tags": [
+      "MCP",
+      "reddit",
+      "marketing",
+      "api",
+      "open source"
+    ],
+    "desc": {
+      "es": "Servidor MCP en Python 3.10+ (MIT, cero dependencias) con modo --demo sin conexión para prevalidar reglas de subreddits y API REST OpenAPI 3.1 para flujos de publicación en Reddit.",
+      "en": "MIT-licensed zero-dependency Python 3.10+ MCP server with offline --demo mode for pre-checking Reddit drafts against subreddit rules, plus a free browser rule pre-checker and OpenAPI 3.1 REST API."
+    },
+    "addedAt": "2026-12-17"
   }
 ]
