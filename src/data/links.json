@@ -8419,6 +8419,8 @@
       "en": "Free browser-local JSON formatting, validation and syntax-repair previews without uploading input. No account required."
     },
     "addedAt": "2026-12-18"
+  },
+  {
     "id": "seedtopic-mcp",
     "url": "https://seedtopic.com/api-docs?lang=en#mcp",
     "name": "SeedTopic MCP",
