@@ -1597,6 +1597,23 @@
     }
   },
   {
+    "id": "spokesx",
+    "url": "https://www.spokesx.com",
+    "name": "SpokesX",
+    "category": "ai",
+    "tags": [
+      "video",
+      "avatars",
+      "marketing",
+      "workspace"
+    ],
+    "desc": {
+      "es": "Workspace de creación de videos cortos con portavoces IA reutilizables, cotización exacta de créditos, revisión previa y 6 calculadoras web gratuitas sin registro.",
+      "en": "AI spokesperson and prompt video marketing workspace with reusable AIGC actors, exact pre-generation credit quotes, human review, MP4 export, and 6 free no-signup tools."
+    },
+    "addedAt": "2026-12-17"
+  },
+  {
     "id": "free-for-dev",
     "url": "https://free-for.dev",
     "name": "Free for Dev",
@@ -8387,6 +8404,21 @@
     "addedAt": "2026-12-17"
   },
   {
+    "id": "bestjson",
+    "url": "https://bestjson.com/",
+    "name": "BestJSON",
+    "category": "build",
+    "tags": [
+      "json",
+      "formatter",
+      "validator",
+      "free"
+    ],
+    "desc": {
+      "es": "Herramientas JSON gratuitas en el navegador para formatear, validar y previsualizar reparaciones de sintaxis sin subir los datos. No requiere cuenta.",
+      "en": "Free browser-local JSON formatting, validation and syntax-repair previews without uploading input. No account required."
+    },
+    "addedAt": "2026-12-18"
     "id": "seedtopic-mcp",
     "url": "https://seedtopic.com/api-docs?lang=en#mcp",
     "name": "SeedTopic MCP",
