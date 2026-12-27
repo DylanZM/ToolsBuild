@@ -8437,5 +8437,23 @@
       "en": "MIT-licensed zero-dependency Python 3.10+ MCP server with offline --demo mode for pre-checking Reddit drafts against subreddit rules, plus a free browser rule pre-checker and OpenAPI 3.1 REST API."
     },
     "addedAt": "2026-12-17"
+  },
+  {
+    "id": "made-of-jelly",
+    "url": "https://madeofjelly.com/",
+    "name": "Made of Jelly",
+    "category": "icons",
+    "tags": [
+      "icons",
+      "animated",
+      "react",
+      "npm",
+      "mcp"
+    ],
+    "desc": {
+      "es": "Iconos animados gratuitos para la web con librería React en npm y opciones para copiar en React, HTML, SVG o Lottie; incluye un servidor MCP para buscarlos desde el editor.",
+      "en": "Free animated icons for the web with a React library on npm and copy options for React, HTML, SVG or Lottie; includes an MCP server to find them from your editor."
+    },
+    "addedAt": "2026-12-27"
   }
 ]
