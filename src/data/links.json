@@ -8455,5 +8455,24 @@
       "en": "Free animated icons for the web with a React library on npm and copy options for React, HTML, SVG or Lottie; includes an MCP server to find them from your editor."
     },
     "addedAt": "2026-12-27"
+  },
+  {
+    "id": "glaze-ui",
+    "url": "https://glazeui.xyz/",
+    "name": "Glaze UI",
+    "category": "components",
+    "tags": [
+      "react",
+      "components",
+      "blocks",
+      "animated icons",
+      "open source",
+      "pro"
+    ],
+    "desc": {
+      "es": "105 componentes React gratuitos (Apache 2.0) con cuatro acabados en claro y oscuro, más 65 iconos animados; Pro añade 46 pantallas completas y 14 componentes por pago único.",
+      "en": "105 free React components (Apache 2.0) in four finishes, light and dark, plus 65 animated icons; Pro adds 46 finished screens and 14 extra components for a one-time fee."
+    },
+    "addedAt": "2026-12-27"
   }
 ]
