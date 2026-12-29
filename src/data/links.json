@@ -8437,5 +8437,23 @@
       "en": "MIT-licensed zero-dependency Python 3.10+ MCP server with offline --demo mode for pre-checking Reddit drafts against subreddit rules, plus a free browser rule pre-checker and OpenAPI 3.1 REST API."
     },
     "addedAt": "2026-12-17"
+  },
+  {
+    "id": "bulkpublish-mcp",
+    "url": "https://www.bulkpublish.com",
+    "name": "BulkPublish MCP",
+    "category": "MCPs",
+    "tags": [
+      "MCP",
+      "social media",
+      "scheduling",
+      "marketing",
+      "api"
+    ],
+    "desc": {
+      "es": "Servidor MCP alojado para programar y publicar contenido en 15 redes sociales y consultar analíticas desde Claude, Cursor y otros asistentes. Incluye plan gratuito.",
+      "en": "Hosted MCP server for scheduling and publishing posts to 15 social networks and reading analytics from Claude, Cursor and other assistants. Free plan included."
+    },
+    "addedAt": "2026-12-29"
   }
 ]
