@@ -8437,5 +8437,22 @@
       "en": "MIT-licensed zero-dependency Python 3.10+ MCP server with offline --demo mode for pre-checking Reddit drafts against subreddit rules, plus a free browser rule pre-checker and OpenAPI 3.1 REST API."
     },
     "addedAt": "2026-12-17"
+  },
+  {
+    "id": "12happy",
+    "url": "https://www.12hpy.com/es/free-uptime-monitoring",
+    "name": "12happy",
+    "category": "build",
+    "tags": [
+      "monitoring",
+      "uptime",
+      "status page",
+      "free plan"
+    ],
+    "desc": {
+      "es": "Vigila sitios web, APIs y servidores cada 5 minutos y avisa cuando dejan de responder. Plan gratis con 50 monitores, sin tarjeta.",
+      "en": "Checks websites, APIs and servers every 5 minutes and alerts you when one stops responding. Free plan with 50 monitors, no card."
+    },
+    "addedAt": "2026-12-31"
   }
 ]
