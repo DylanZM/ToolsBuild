@@ -8474,5 +8474,23 @@
       "en": "105 free React components (Apache 2.0) in four finishes, light and dark, plus 65 animated icons; Pro adds 46 finished screens and 14 extra components for a one-time fee."
     },
     "addedAt": "2026-12-27"
+  },
+  {
+    "id": "zetrenoid",
+    "url": "https://zetrenoid.com/",
+    "name": "Zetrenoid",
+    "category": "utilities",
+    "tags": [
+      "csv",
+      "excel",
+      "parquet",
+      "sqlite",
+      "data tools"
+    ],
+    "desc": {
+      "es": "Herramientas gratuitas para limpiar, validar, unir, dividir y convertir archivos CSV, Excel, JSONL, Parquet y SQLite, la mayoria en el navegador. No requiere cuenta.",
+      "en": "Free tools to clean, validate, merge, split and convert CSV, Excel, JSONL, Parquet and SQLite files, most of them in the browser. No account required."
+    },
+    "addedAt": "2027-01-02"
   }
 ]
