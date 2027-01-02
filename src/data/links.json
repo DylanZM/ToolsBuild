@@ -8494,6 +8494,24 @@
     "addedAt": "2027-01-02"
   },
   {
+    "id": "bulkpublish-mcp",
+    "url": "https://www.bulkpublish.com",
+    "name": "BulkPublish MCP",
+    "category": "MCPs",
+    "tags": [
+      "MCP",
+      "social media",
+      "scheduling",
+      "marketing",
+      "api"
+    ],
+    "desc": {
+      "es": "Servidor MCP alojado para programar y publicar contenido en 15 redes sociales y consultar analíticas desde Claude, Cursor y otros asistentes. Incluye plan gratuito.",
+      "en": "Hosted MCP server for scheduling and publishing posts to 15 social networks and reading analytics from Claude, Cursor and other assistants. Free plan included."
+    },
+    "addedAt": "2026-12-29"
+  },
+  {
     "id": "agent-parts-mcp-registry-fields",
     "url": "https://agentparts.dev/data/mcp-registry-fields/",
     "name": "Agent Parts – MCP Registry Fields",
