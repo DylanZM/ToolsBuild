@@ -8437,5 +8437,112 @@
       "en": "MIT-licensed zero-dependency Python 3.10+ MCP server with offline --demo mode for pre-checking Reddit drafts against subreddit rules, plus a free browser rule pre-checker and OpenAPI 3.1 REST API."
     },
     "addedAt": "2026-12-17"
+  },
+  {
+    "id": "made-of-jelly",
+    "url": "https://madeofjelly.com/",
+    "name": "Made of Jelly",
+    "category": "icons",
+    "tags": [
+      "icons",
+      "animated",
+      "react",
+      "npm",
+      "mcp"
+    ],
+    "desc": {
+      "es": "Iconos animados gratuitos para la web con librería React en npm y opciones para copiar en React, HTML, SVG o Lottie; incluye un servidor MCP para buscarlos desde el editor.",
+      "en": "Free animated icons for the web with a React library on npm and copy options for React, HTML, SVG or Lottie; includes an MCP server to find them from your editor."
+    },
+    "addedAt": "2026-12-27"
+  },
+  {
+    "id": "glaze-ui",
+    "url": "https://glazeui.xyz/",
+    "name": "Glaze UI",
+    "category": "components",
+    "tags": [
+      "react",
+      "components",
+      "blocks",
+      "animated icons",
+      "open source",
+      "pro"
+    ],
+    "desc": {
+      "es": "105 componentes React gratuitos (Apache 2.0) con cuatro acabados en claro y oscuro, más 65 iconos animados; Pro añade 46 pantallas completas y 14 componentes por pago único.",
+      "en": "105 free React components (Apache 2.0) in four finishes, light and dark, plus 65 animated icons; Pro adds 46 finished screens and 14 extra components for a one-time fee."
+    },
+    "addedAt": "2026-12-27"
+  },
+  {
+    "id": "zetrenoid",
+    "url": "https://zetrenoid.com/",
+    "name": "Zetrenoid",
+    "category": "utilities",
+    "tags": [
+      "csv",
+      "excel",
+      "parquet",
+      "sqlite",
+      "data tools"
+    ],
+    "desc": {
+      "es": "Herramientas gratuitas para limpiar, validar, unir, dividir y convertir archivos CSV, Excel, JSONL, Parquet y SQLite, la mayoria en el navegador. No requiere cuenta.",
+      "en": "Free tools to clean, validate, merge, split and convert CSV, Excel, JSONL, Parquet and SQLite files, most of them in the browser. No account required."
+    },
+    "addedAt": "2027-01-02"
+  },
+  {
+    "id": "bulkpublish-mcp",
+    "url": "https://www.bulkpublish.com",
+    "name": "BulkPublish MCP",
+    "category": "MCPs",
+    "tags": [
+      "MCP",
+      "social media",
+      "scheduling",
+      "marketing",
+      "api"
+    ],
+    "desc": {
+      "es": "Servidor MCP alojado para programar y publicar contenido en 15 redes sociales y consultar analíticas desde Claude, Cursor y otros asistentes. Incluye plan gratuito.",
+      "en": "Hosted MCP server for scheduling and publishing posts to 15 social networks and reading analytics from Claude, Cursor and other assistants. Free plan included."
+    },
+    "addedAt": "2026-12-29"
+  },
+  {
+    "id": "agent-parts-mcp-registry-fields",
+    "url": "https://agentparts.dev/data/mcp-registry-fields/",
+    "name": "Agent Parts – MCP Registry Fields",
+    "category": "build",
+    "tags": [
+      "mcp",
+      "json",
+      "diff",
+      "free"
+    ],
+    "desc": {
+      "es": "Compara dos registros JSON de MCP Registry en el navegador. Detecta cambios en nueve grupos de campos para el mismo servidor y la misma versión.",
+      "en": "Compare two MCP Registry JSON records in your browser. Check nine field groups for changes between records of the same server and version."
+    },
+    "addedAt": "2026-12-28"
+  },
+  {
+    "id": "12happy",
+    "url": "https://www.12hpy.com/es/free-uptime-monitoring",
+    "name": "12happy",
+    "category": "build",
+    "tags": [
+      "monitoring",
+      "uptime",
+      "status page",
+      "free plan"
+    ],
+    "desc": {
+      "es": "Vigila sitios web, APIs y servidores cada 5 minutos y avisa cuando dejan de responder. Plan gratis con 50 monitores, sin tarjeta.",
+      "en": "Checks websites, APIs and servers every 5 minutes and alerts you when one stops responding. Free plan with 50 monitors, no card."
+    },
+    "addedAt": "2026-12-31"
   }
 ]
