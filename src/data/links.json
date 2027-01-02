@@ -8510,5 +8510,22 @@
       "en": "Hosted MCP server for scheduling and publishing posts to 15 social networks and reading analytics from Claude, Cursor and other assistants. Free plan included."
     },
     "addedAt": "2026-12-29"
+  },
+  {
+    "id": "agent-parts-mcp-registry-fields",
+    "url": "https://agentparts.dev/data/mcp-registry-fields/",
+    "name": "Agent Parts – MCP Registry Fields",
+    "category": "build",
+    "tags": [
+      "mcp",
+      "json",
+      "diff",
+      "free"
+    ],
+    "desc": {
+      "es": "Compara dos registros JSON de MCP Registry en el navegador. Detecta cambios en nueve grupos de campos para el mismo servidor y la misma versión.",
+      "en": "Compare two MCP Registry JSON records in your browser. Check nine field groups for changes between records of the same server and version."
+    },
+    "addedAt": "2026-12-28"
   }
 ]
