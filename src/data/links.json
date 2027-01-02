@@ -8439,6 +8439,61 @@
     "addedAt": "2026-12-17"
   },
   {
+    "id": "made-of-jelly",
+    "url": "https://madeofjelly.com/",
+    "name": "Made of Jelly",
+    "category": "icons",
+    "tags": [
+      "icons",
+      "animated",
+      "react",
+      "npm",
+      "mcp"
+    ],
+    "desc": {
+      "es": "Iconos animados gratuitos para la web con librería React en npm y opciones para copiar en React, HTML, SVG o Lottie; incluye un servidor MCP para buscarlos desde el editor.",
+      "en": "Free animated icons for the web with a React library on npm and copy options for React, HTML, SVG or Lottie; includes an MCP server to find them from your editor."
+    },
+    "addedAt": "2026-12-27"
+  },
+  {
+    "id": "glaze-ui",
+    "url": "https://glazeui.xyz/",
+    "name": "Glaze UI",
+    "category": "components",
+    "tags": [
+      "react",
+      "components",
+      "blocks",
+      "animated icons",
+      "open source",
+      "pro"
+    ],
+    "desc": {
+      "es": "105 componentes React gratuitos (Apache 2.0) con cuatro acabados en claro y oscuro, más 65 iconos animados; Pro añade 46 pantallas completas y 14 componentes por pago único.",
+      "en": "105 free React components (Apache 2.0) in four finishes, light and dark, plus 65 animated icons; Pro adds 46 finished screens and 14 extra components for a one-time fee."
+    },
+    "addedAt": "2026-12-27"
+  },
+  {
+    "id": "zetrenoid",
+    "url": "https://zetrenoid.com/",
+    "name": "Zetrenoid",
+    "category": "utilities",
+    "tags": [
+      "csv",
+      "excel",
+      "parquet",
+      "sqlite",
+      "data tools"
+    ],
+    "desc": {
+      "es": "Herramientas gratuitas para limpiar, validar, unir, dividir y convertir archivos CSV, Excel, JSONL, Parquet y SQLite, la mayoria en el navegador. No requiere cuenta.",
+      "en": "Free tools to clean, validate, merge, split and convert CSV, Excel, JSONL, Parquet and SQLite files, most of them in the browser. No account required."
+    },
+    "addedAt": "2027-01-02"
+  },
+  {
     "id": "12happy",
     "url": "https://www.12hpy.com/es/free-uptime-monitoring",
     "name": "12happy",
